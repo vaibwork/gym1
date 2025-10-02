@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Billing App – Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="gymName">Settings</h1>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="candidates.html">Candidates</a>
+      <a href="billing.html">Billing</a>
+      <a href="settings.html" class="active">Settings</a>
+    </nav>
+  </header>
+  <div class="container">
+    <h2>Gym Details</h2>
+    <form id="settingsForm">
+      <div class="form-group">
+        <label for="gymNameInput">Gym Name</label>
+        <input type="text" id="gymNameInput" required>
+      </div>
+      <div class="form-group">
+        <label for="logoInput">Upload Logo (PNG)</label>
+        <input type="file" id="logoInput" accept="image/png">
+        <div id="logoPreview" style="margin-top:0.5rem;"></div>
+      </div>
+      <div class="form-group">
+        <label for="phoneInput">Phone</label>
+        <input type="tel" id="phoneInput" required>
+      </div>
+      <div class="form-group">
+        <label for="addressInput">Address</label>
+        <textarea id="addressInput" rows="2" required></textarea>
+      </div>
+      <div class="form-group toggle">
+        <input type="checkbox" id="gstEnabled">
+        <label for="gstEnabled">Enable GST</label>
+      </div>
+      <div class="form-group" id="gstNumberGroup" style="display:none;">
+        <label for="gstNumber">GST Number</label>
+        <input type="text" id="gstNumber">
+      </div>
+      <h2>Charge Slabs (₹)</h2>
+      <div class="form-group">
+        <label for="monthlyCharge">Monthly</label>
+        <input type="number" id="monthlyCharge" required>
+      </div>
+      <div class="form-group">
+        <label for="quarterlyCharge">Quarterly</label>
+        <input type="number" id="quarterlyCharge" required>
+      </div>
+      <div class="form-group">
+        <label for="halfYearlyCharge">Half Yearly</label>
+        <input type="number" id="halfYearlyCharge" required>
+      </div>
+      <div class="form-group">
+        <label for="yearlyCharge">Yearly</label>
+        <input type="number" id="yearlyCharge" required>
+      </div>
+      <button type="submit" class="btn">Save Settings</button>
+    </form>
+  </div>
+  <script src="storage.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

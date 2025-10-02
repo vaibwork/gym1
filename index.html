@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Billing App – Dashboard</title>
+  <!-- Stylesheet moved to project root -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="gymName">Gym Dashboard</h1>
+    <nav>
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="candidates.html">Candidates</a>
+      <a href="billing.html">Billing</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="cards" id="summaryCards">
+      <!-- Summary cards will be injected here -->
+    </div>
+    <h2>Recent Invoices</h2>
+    <table id="recentInvoicesTable">
+      <thead>
+        <tr>
+          <th>Invoice #</th>
+          <th>Date</th>
+          <th>Candidate</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Recent invoices will be populated here -->
+      </tbody>
+    </table>
+    <h2>Membership Breakdown</h2>
+    <table id="membershipBreakdownTable">
+      <thead>
+        <tr>
+          <th>Membership</th>
+          <th>Count</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Breakdown data will be populated here -->
+      </tbody>
+    </table>
+  </div>
+  <!-- Scripts moved to project root -->
+  <script src="storage.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "gym-billing-app",
+  "version": "1.0.0",
+  "description": "A simple, static billing application for gym management that can be deployed to Vercel. This project manages candidates, invoices and gym settings using client‑side JavaScript and localStorage.",
+  "scripts": {
+    "start": "echo 'This is a static project. Use a static file server to run.'"
+  },
+  "license": "MIT"
+}

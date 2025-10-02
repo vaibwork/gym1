@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Billing App – Candidates</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="gymName">Candidates</h1>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="candidates.html" class="active">Candidates</a>
+      <a href="billing.html">Billing</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+      <h2>Candidate List</h2>
+      <a href="candidate_form.html" class="btn">Add Candidate</a>
+    </div>
+    <table id="candidatesTable">
+      <thead>
+        <tr>
+          <th>Membership ID</th>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Membership</th>
+      <th>Document</th>
+      <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Candidate rows will appear here -->
+      </tbody>
+    </table>
+  </div>
+  <script src="storage.js"></script>
+  <script src="candidates.js"></script>
+</body>
+</html>
